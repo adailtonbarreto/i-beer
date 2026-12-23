@@ -2,6 +2,32 @@
 
 Distribuidora de bebidas com catálogo responsivo, sacola, pedidos, estoque e painel administrativo. Implementação independente em JavaScript. A branch master preserva o projeto Ionic inicial.
 
+## Demonstração
+
+[▶ Assistir ao vídeo de demonstração (MP4 · 25 segundos)](docs/media/demonstracao.mp4)
+
+O vídeo mostra um pedido real no ambiente de demonstração: seleção de produtos, sacola, confirmação do pedido, gestão pelo painel, acompanhamento da entrega e consulta ao estoque. Todos os dados são fictícios.
+
+## Telas do sistema
+
+### Catálogo web
+
+![Catálogo da distribuidora](docs/media/catalogo.jpg)
+
+| Sacola e finalização | Acompanhamento do pedido |
+| --- | --- |
+| ![Sacola e finalização](docs/media/sacola.jpg) | ![Acompanhamento do pedido](docs/media/acompanhamento.jpg) |
+
+| Painel de pedidos | Controle de estoque |
+| --- | --- |
+| ![Painel de pedidos](docs/media/painel-pedidos.jpg) | ![Controle de estoque](docs/media/estoque.jpg) |
+
+### Catálogo web responsivo
+
+<img src="docs/media/catalogo-mobile.jpg" alt="Catálogo web em largura de celular" width="280">
+
+Capturas feitas no navegador com produtos de exemplo. A versão mobile acima representa o site responsivo. O aplicativo Expo ainda não foi testado em dispositivo físico.
+
 ## Stack
 
 - Web: React 19 + Vite 8, CSS próprio.
